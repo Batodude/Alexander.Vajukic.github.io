@@ -1,0 +1,406 @@
+<!DOCTYPE HTML>
+<!--
+	Solid State by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Elements - Solid State by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<!-- Lägg den här CSS-koden EN gång högst upp eller i en separat CSS-fil -->
+<style>
+  .popup-thumb {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+  }
+
+  .popup-overlay {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.8);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .popup-img {
+    max-width: 90%;
+    max-height: 90%;
+    box-shadow: 0 0 20px#fff;
+  }
+
+  .popup-bg {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+  }
+
+  input[type="checkbox"]:checked + label + .popup-overlay {
+    display: flex;
+  }
+</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Page Wrapper -->
+			<div id="page-wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Cutscene Project</a></h1>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<div class="inner">
+							<h2>Menu</h2>
+							<ul class="links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="generic.html">Shura´s Gauntlet</a></li>
+								<li><a href="elements.html">Cutscene Project</a></li>
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
+
+				<!-- Wrapper -->
+					<section id="wrapper">
+						<header>
+							<div class="inner">
+								<h2>Cutscene Project</h2>
+								<section>
+									<img src="images/GamePoster.jpg" alt="Cutscene Project Image" class="project-image" style="max-width: 80%; height: auto; display: block; margin: 20px auto;">
+								</section><p>Please check out the Cutscene Project at itch.io at <a href="https://batodude.itch.io/cutscene-project">Cutscene Project.itch.io</a></p>
+							</div>
+						</header>
+
+						<!-- Content -->
+							<div class="wrapper">
+								<div class="inner">
+
+									<section>
+										<h3 class="major">Introduction</h3>
+										<p>This project was part of an essay exploring which style of cutscenes players prefer either interactive or non-interactive. To investigate this, I implemented both styles within the same scene after a boss fight. 
+											By allowing players to experience two different narrative approaches in the same context, I was able to better observe player engagement, agency, and emotional response. 
+											This design choice helped support the results of my research and provided valuable insights into how different presentation styles affect player experience.</p>
+
+										<p>Interactive Cutscene: After the boss is defeated the player is still in control of the
+												scene. The player can still move the character and the camera around and make different
+												choices that will shape the fate of the boss. This gives more agency to the players. It
+												gives the player an opportunity to be more active and be in control of the scene, rather
+												than being just an observer.
+											</p>
+
+											</p>Non-Interactive Cutscene: After the boss is defeated the control is taken away from
+												the player and a predetermined cutscene is played. It gives a more focused cinematic
+												experience that guides the player. The player is more of a spectator and the characters
+												are in control of how the scene concludes.</p>
+
+										<section class="features">
+											<!--Player Movement-->
+										<article>
+											<!--Popup21-->
+											<h3 class="major">Player Movement</h3>
+
+										<p>This script controls player movement, jumping, shooting, and reloading in a third-person action game. It features physics-based movement with air control, camera-aligned aiming, and animation handling for various player states (idle, run, jump, shoot, reload). It also manages projectile logic, fire rate control, and reloading via coroutines.
+											Since this was my first time working on gameplay and combat mechanics, I made the mistake of bundling everything into a single script. In hindsight, splitting it into smaller scripts for input, movement, shooting, and animation separately. This would have made the code cleaner, easier to manage, and more reusable.
+										</p>
+										</article>
+											<!--HEALTH SYSTEM-->
+										<article>
+
+										<!--Popup2-->
+											<input type="checkbox" id="popup2" hidden>
+										<label for="popup2">
+											<img src="images/BossHealth.gif" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup2" class="popup-bg">
+											<img src="images/BossHealth.gif" class="popup-img">
+											</label>
+										</div>
+											<p>For the games health system I created three scripts Health, Enemy and Player</p>
+										<p>The Health script manages the health with the use of the UI slider. It sets its max value and updates the health.
+											Depending on the remaining helath the slider will change color going from green to red.</p>
+											<p>If the player is defeated the scene will reload. If the boss is defeated, the scene will fade to black and transition to the next scene.</p>
+										</article>
+
+										<!--DAMAGE SYSTEM-->
+										<article>
+											<!--Popup3-->
+											<h3 class="major">Damage System</h3>
+											<input type="checkbox" id="popup3" hidden>
+										<label for="popup3">
+											<img src="images/BulletPrefab.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup3" class="popup-bg">
+											<img src="images/BulletPrefab.jpg" class="popup-img">
+											</label>
+										</div>
+											<p>I created two identical bullet prefabs called PlayerBullet and EnemyBullet.</p>
+												</p>For the PlayerBullet i created a script called Bullet to damage the enemy.</p>
+												</p>The same goes for EnemyBullet i created a script called EnemyBullet to damage the player.</p>
+												<p>I added a Sphere Collider that detects when it hits the target.</p>
+										</article>
+
+										<!--BOSS FIGHT-->
+										<article>
+											<!--Popup4-->
+											<h3 class="major">Boss fight</h3>
+
+										<input type="checkbox" id="popup4" hidden>
+										<label for="popup4">
+											<img src="images/BossScreenShot.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup4" class="popup-bg">
+											<img src="images/BossScreenShot.jpg" class="popup-img">
+											</label>
+										</div>
+
+										<p>For the boss I created two scripts Enemy AI and Rotate Enemy Move. The Enemy AI script is designed to attack the player character.
+											The Rotate Enemy Move script was used to have the enemy character rotate towards the player when attacking.
+											I also addded a Nav Mesh Agent to the enemy so it moves towards the player instead of teleporting right in front it.
+										</p>
+										</article>
+
+										<!--UI-->
+										<article>
+											<h3 class="major">UI</h3>
+
+										<p>I created a branching dialogue system using Unity’s Canvas and TextMeshPro. Players navigate choices with the scroll wheel or keyboard, and selected options change the conversation flow. 
+											Dialogue branches are stored in a dictionary and lead to multiple endings (Let him go, Arrest him, or Kill him).</p>
+
+											<p>Choice buttons are dynamically generated, auto-size to fit text, and highlight the current selection. The system gives players narrative control and is fully integrated with the game’s UI.</p>
+										</article>
+
+										<!--CUTSCENES-->
+										<article>
+											<h3 class="major">Cutscene</h3>
+											
+											<!--Popup6-->
+											<input type="checkbox" id="popup6" hidden>
+										<label for="popup6">
+											<img src="images/UnityTimeline.gif" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup6" class="popup-bg">
+											<img src="images/UnityTimeline.gif" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<p>The games cutscenes were dreated by using Unity´s Timeline function. With it I placed multiple virtual cameras to create different shots.</p>
+
+										<p>I placed multiple signal receivers in order to trigger the dialogue. And once the cutscene ends the final signal receiver triggers the fade to black effect.</p>
+										</article>
+
+										<!--MAIN MENU-->
+										<article>
+											<!--Popup9-->
+										<h3 class="major">Main Menu</h3>
+
+										<input type="checkbox" id="popup9" hidden>
+										<label for="popup9">
+											<img src="images/Main-Menu.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup9" class="popup-bg">
+											<img src="images/Main-Menu.jpg" class="popup-img">
+											</label>
+										</div>
+
+										<p>The main menu serves as the entry point to the game and allows players to navigate between different gameplay options. 
+											I created it using Unity’s UI system, with multiple panels for the main menu, a “How to Play” section, and play mode selection.</p>
+
+										<p>Players can choose between two types of boss battle experiences: Interactive and Non-Interactive. 
+										These options load different scenes depending on the player’s choice. The menu also includes a quit button and clear navigation with back functionality.</p>
+										</article>
+
+										<!--LEVEL DESIGN-->
+										<article>
+											<h3 class="major">Level Design</h3>
+											<p>The playable level in Cutscene Project was built using several high-quality assets from the Unity Asset Store.
+												The scene was assembled and modified to support narrative pacing, dramatic cutscenes, and the confrontation between the Player and the Villain.</p>
+
+											<!--Popup10-->
+										<input type="checkbox" id="popup10" hidden>
+										<label for="popup10">
+											<img src="images/CityOverview.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup10" class="popup-bg">
+											<img src="images/CityOverview.jpg"class="popup-img" style="max-width: 800px; height: auto;">
+											</label>
+										</div>
+										
+										<!--Popup12-->
+										<input type="checkbox" id="popup12" hidden>
+										<label for="popup12">
+											<img src="images/CityWaterview.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup12" class="popup-bg">
+											<img src="images/CityWaterview.jpg" class="popup-img" style="max-width: 1000px; height: auto;">
+											</label>
+										</div>
+										<header>ASSET CREDITS</header>
+										Playable Character
+										<p>Robot Hero : PBR HP Polyart by Dungeon Mason</p>
+
+										<header>Urban Environment & Props</header>
+										<p>Modular Lowpoly Streets by EVPO Games
+										(Used for benches, café chairs/tables, trees, and road markings)</p>
+
+										<header>Vehicles & Roads</header>
+										<p>Low Poly Road Pack by Broken Vector
+										(Used for cars and a highway bridge)</p>
+
+										<header>Buildings & Skybox</header>
+										<p>Cartoon Buildings Constructor – Lite by 3d.rina</p>
+
+										<header>Terrain, Mountains & Water</header>
+										<p>LowPoly Forest – Lite (Asset no longer listed; creator unknown)
+										(Used for large terrain elements like mountains and lakes)</p>
+
+										<header>VTOL Aircraft for Cutscene</header>
+										<p>Nave (Asset no longer listed; creator unknown)
+										(Used as the flying vehicle passing over the player during cutscenes)</p>
+										</article>
+
+										<!--NARRATIVE DESIGN-->
+										<article>
+											<!--Popup13-->
+											<h3 class="major">Narrative Design</h3>
+											<p>Cutscene Project presents a cinematic experience where narrative plays a central role in shaping the player's emotional journey. 
+												The game blends non-interactive and interactive cutscenes to immerse the player in a tense and personal conflict between two central characters, the Player and the Villain.</p>
+
+											<header>NON	-INTERACTIVE CUTSCENES</header>
+											<p>The non-interactive sequences are presented like a traditional cutscene where the player watches rather than acts. These scenes deliver exposition, reveal character motivations, and build the emotional tension leading up to the final confrontation. 
+											Carefully timed camera work and dialogue help portray the weight of the moment, giving the player a sense of witnessing a personal drama unfold.</p>
+
+											<header>INTERACTIVE CUTSCENES & DECISION-MAKING</header>
+											<p>The interactive cutscenes allow the player to engage with the story through dialogue choices. These branching moments allow players to question the Villain, uncover past secrets, and ultimately shape the outcome. 
+											Each choice affects the direction of the conversation and leads to one of three unique endings: Let Him Go, Arrest Him, or Kill Him.</p>
+											
+											<input type="checkbox" id="popup13" hidden>
+										<label for="popup13">
+											<img src="images/DialogueTree.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup13" class="popup-bg">
+											<img src="images/DialogueTree.jpg" class="popup-img" style="width: 900px; height: 610px;">
+											</label>
+										</div>
+
+											<p>Rather than relying on complex branching mechanics, the game’s narrative is designed to feel like a confrontation where the player must choose how much empathy, control, or vengeance to show. 
+											The system supports multiple dialogue paths, giving weight to the player's role in deciding justice, morality, and closure.</p>
+										</article>
+
+										<!--DECISION MAKING-->
+										<article>
+											<h3 class="major">Decision Making</h3>
+											<p>Decision-making plays a central role in Cutscene Project, shaping both the narrative and the player's moral experience. Throughout the final confrontation, players are presented with dialogue choices that branch into different emotional paths, revealing more about the characters' past and motivations.
+												These choices aren’t just cosmetic, they directly influence how the story unfolds and which ending the player receives.</p>
+
+												<p>I implemented a multi-layered system in Unity where each choice can unlock new lines of dialogue, trigger emotional responses from the antagonist, and eventually lead to one of three final outcomes: Kill, Arrest, or Let go. 
+												This creates a sense of agency and consequence, encouraging players to think about their actions rather than simply progressing forward.</p>
+
+											<!--Popup14-->
+										<input type="checkbox" id="popup14" hidden>
+										<label for="popup14">
+											<img src="images/DialogueChoices.gif" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup14" class="popup-bg">
+											<img src="images/DialogueChoices.gif"class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+
+										<p>The system was designed to feel intuitive, using scrollable UI, keyboard input, and highlight feedback to keep the interaction smooth and immersive. 
+												It reflects one of my main goals with the project, to make players feel like their decisions matter.</p>
+										</article>
+
+										<!--SCRIPTED SHIP SEQUENCE-->
+										<article>
+											<h3 class="major">Scripted ship sequence</h3>
+											<p>In order to make the game feel more alive. I added a ship model and had it fly over the city at specific points.</p>
+
+										<!--Popup19-->
+										<input type="checkbox" id="popup19" hidden>
+										<label for="popup19">
+											<img src="images/ThreeShips.jpg" class="popup-thumb" style="max-width: 200; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup19" class="popup-bg">
+											<img src="images/ThreeShips.jpg" class="popup-img">
+											</label>
+										</div>
+
+										<p>I added a box collider and attached a script called shipTrigger. The script enables the animation.
+											I also added a script called shipMover. It enables the control the overall speed and enables the ships inactive when they reach their destination.<p>
+										<!-- Popup20 -->
+										<div class="popup-container">
+										<input type="checkbox" id="popup20" hidden>
+										
+										<!-- Trigger thumbnail -->
+										<label for="popup20">
+											<img src="images/ShipTrigger.gif" class="popup-thumb">
+										</label>
+
+										<!-- Popup content -->
+										<div class="popup-overlay">
+											<label for="popup20" class="popup-bg">
+											<img src="images/ShipTrigger.gif" class="popup-img">
+											</label>
+										</div>
+										</article>
+									</section>
+								</div>
+							</div>
+					</section>
+
+					<!-- Content -->
+							<div class="wrapper">
+								<div class="inner">
+
+									<h3 class="major">Link to scripts</h3>
+									<p>Please check out the scripts that I developed for the game.
+									<article><a href="https://github.com/Batodude/CutsceneProject">Click Here</a>
+									</p></article>
+
+				<!-- Footer -->
+					<section id="footer">
+						<div class="inner">
+							<ul class="copyright">
+								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

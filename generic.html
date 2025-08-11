@@ -1,0 +1,384 @@
+<!DOCTYPE HTML>
+<!--
+	Solid State by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Generic - Solid State by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		
+		<!-- Lägg den här CSS-koden EN gång högst upp eller i en separat CSS-fil -->
+<style>
+  .popup-thumb {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+  }
+
+  .popup-overlay {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.8);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .popup-img {
+    max-width: 90%;
+    max-height: 90%;
+    box-shadow: 0 0 20px#fff;
+  }
+
+  .popup-bg {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+  }
+
+  input[type="checkbox"]:checked + label + .popup-overlay {
+    display: flex;
+  }
+</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Page Wrapper -->
+			<div id="page-wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Shura´s Gauntlet</a></h1>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<div class="inner">
+							<h2>Menu</h2>
+							<ul class="links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="generic.html">Shura´s Gauntlet</a></li>
+								<li><a href="elements.html">Cutscene Project</a></li>
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
+
+				<!-- Wrapper -->
+					<section id="wrapper">
+						<header>
+							<div class="inner">
+								<h2>Shura´s Gauntlet</h2>
+								<section>
+									<img src="images/Shuras.png" alt="Shura´s Gauntlet Image" class="project-image" style="max-width: 80%; height: auto; display: block; margin: 20px auto;">
+								</section><p>The build is currently unavailable for download due to Unity account limitations. Please checkout the trailer for the game <a href="https://www.youtube.com/watch?v=ry1JVVMaW0Y">here.</a></p>
+							</div>
+						</header>
+
+						<!-- Content -->
+							<div class="wrapper">
+								<div class="inner">
+
+									<h3 class="major">Introduction</h3>
+									<p>Shura’s Gauntlet is a third-person fighting game with a heavy emphasis on intense, boss battles. 
+										As the most ambitious group project I’ve worked on, it challenged us to build a full combat experience from the ground up.
+									</p>
+									
+									<h3 class="major">My Contribution</h3>
+									<p>My main contributions included designing the game’s health and damage systems, implementing the UI, composing original music, and building the level layouts. 
+										Together, these systems formed the core of the game’s feedback loop, from the visual health indicators to the flow and atmosphere of each boss arena.</p>
+
+									<section class="features">
+										<!--HEALTH SYSTEM-->
+										<article>
+											<!--Popup1-->
+											<h3 class="major">Health System</h3>
+											<input type="checkbox" id="popup1" hidden>
+										<label for="popup1">
+											<img src="images/Shuras.Healthbar.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup1" class="popup-bg">
+											<img src="images/Shuras.Healthbar.jpg" class="popup-img">
+											</label>
+										</div>
+										<p>For the games health system I created three scripts Health, Boss and Player</p>
+										<p>The Health script manages the health with the use of the UI slider. It sets its max value and updates the health.
+											Depending on the remaining helath the slider will change color going from green to red.
+										</p>
+										<p>The Boss script handles the bosses multiple rounds. 
+											The script has the boss taking damage, trigger animations and resets inbetween rounds.
+										</p>
+										<p>The Player script handles the health, blocking, damage and amount of rounds.
+											The player can block incoming attacks to avoid damage. The script also manages UI feedback, animations and scene transitions.
+										</p>
+										</article>
+										
+										<!--DAMAGE SYSTEM-->
+										<article>
+											<!--Popup2-->
+											<h3 class="major">Damage System</h3>
+											<input type="checkbox" id="popup2" hidden>
+										<label for="popup2">
+											<img src="images/Shura´s_Gauntlet.Health depletion.gif" class="popup-thumb" style="width: 200px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup2" class="popup-bg">
+											<img src="images/Shura´s_Gauntlet.Health depletion.gif" class="popup-img">
+											</label>
+										</div>
+
+										<!--Popup3-->
+											<input type="checkbox" id="popup3" hidden>
+										<label for="popup3">
+											<img src="images/Shuras.BoxCollider.jpg" class="popup-thumb" style="width: 200px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup3" class="popup-bg">
+											<img src="images/Shuras.BoxCollider.jpg" class="popup-img" style="width: 600px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup4-->
+											<input type="checkbox" id="popup4" hidden>
+										<label for="popup4">
+											<img src="images/Shuras.HandScript.jpg" class="popup-thumb" style="width: 200px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup4" class="popup-bg">
+											<img src="images/Shuras.HandScript.jpg" class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+										<p>For the games Damage System I created three scripts. Hand Hit Boxes and Foot Hit Boxes for the player character.</p>
+										<p>The Enemy Hit Boxes script is attached to the bosses hand object and it uses a Box Collider in order to collide with the player.</p>
+										<p>The Hand Hit Boxes is attached to the player characters hand object and it also uses a Box Collider to collide with the boss.</p>
+										<p>The Foot Hit Boxes is attached to the players foot object and a Box Collider to collide with the enemy.</p>
+										<p>For the boss and player object I added a Capsule Collider that detects the Box Colliders in order to take damage and decrease health.</p>
+										</article>
+
+										<!--UI-->
+										<article>
+											<!--Popup5-->
+											<h3 class="major">UI</h3>
+											<input type="checkbox" id="popup5" hidden>
+										<label for="popup5">
+											<img src="images/Shuras.UI.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup5" class="popup-bg">
+											<img src="images/Shuras.UI.jpg" class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+										<p>For the games UI I used the Unity Canvas and its used show health and rounds. Two healthbars were created PlayerHealthBar and BossHealthBar. The healthbar is made of multiple components.</p>
+										<header>FILL</header>
+										<p>A custom Fill image when decreased it changes colour when damage is taken.</p>
+
+										<!--Popup6-->
+											<input type="checkbox" id="popup6" hidden>
+										<label for="popup6">
+											<img src="images/Shuras.HealthDecrease.gif" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup6" class="popup-bg">
+											<img src="images/Shuras.HealthDecrease.gif" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+										<Header>BORDER</Header>
+										<p>A custom Border designed by a teammate in the graphics department.</p>
+
+										<!--Popup7-->
+											<input type="checkbox" id="popup7" hidden>
+										<label for="popup7">
+											<img src="images/Shuras.Border.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup7" class="popup-bg">
+											<img src="images/Shuras.Border.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+										<header>PROFILE</header>
+										<p>The profile picture of the player character and a background layer that fills up the image.</p>
+
+										<!--Popup8-->
+											<input type="checkbox" id="popup8" hidden>
+										<label for="popup8">
+											<img src="images/Shuras.Profile.jpg" class="popup-thumb" style="max-width: 100px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup8" class="popup-bg">
+											<img src="images/Shuras.Profile.jpg" class="popup-img" style="width: 600px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup9-->
+											<input type="checkbox" id="popup9" hidden>
+										<label for="popup9">
+											<img src="images/Shuras.ProfileBackground.jpg" class="popup-thumb" style="max-width: 100px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup9" class="popup-bg">
+											<img src="images/Shuras.ProfileBackground.jpg" class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+										<header>ROUND INDICATOR</header>
+										<p>The round indicators that turns red when a round is won. Making it easier amount of rounds left.</p>
+										
+										<!--Popup10-->
+											<input type="checkbox" id="popup10" hidden>
+										<label for="popup10">
+											<img src="images/Shuras.PlayerDot.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup10" class="popup-bg">
+											<img src="images/Shuras.PlayerDot.jpg" class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup11-->
+											<input type="checkbox" id="popup11" hidden>
+										<label for="popup11">
+											<img src="images/Shuras.RoundWon.jpg" class="popup-thumb" style="max-width: 115px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup11" class="popup-bg">
+											<img src="images/Shuras.RoundWon.jpg" class="popup-img" style="width: 800px; height: auto;">
+											</label>
+										</div>
+										</article>
+
+										<!--Music-->
+										<article>
+											<!--Popup12-->
+											<h3 class="major">Music</h3>
+											<input type="checkbox" id="popup12" hidden>
+										<label for="popup12">
+											<img src="images/Music.jpg" class="popup-thumb">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup12" class="popup-bg">
+											<img src="images/Music.jpg" class="popup-img">
+											</label>
+										</div>
+										<p>For the games music myself and a fellow designer used an AI music generator called Soundraw.io.</p>
+										<p>The songs were then later downloaded as mp3 files which was then later added into the Music folder in Unity.</p>
+										<p>We created a Audio Source object in the Unity hierarchy. Within the Audio object we added Audio Source and attached the songs.</p>
+										</article>
+										
+										<!--Level Design-->
+										<article>
+											<!--Popup13-->
+											<h3 class="major">Level Design</h3>
+											<input type="checkbox" id="popup13" hidden>
+										<label for="popup13">
+											<img src="images/Shuras.ArenaOverview.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup13" class="popup-bg">
+											<img src="images/Shuras.ArenaOverview.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup14-->
+											<input type="checkbox" id="popup14" hidden>
+										<label for="popup14">
+											<img src="images/Shuras.ArenaCloseUp.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup14" class="popup-bg">
+											<img src="images/Shuras.ArenaCloseUp.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup15-->
+											<input type="checkbox" id="popup15" hidden>
+										<label for="popup15">
+											<img src="images/Shuras.ForestOverview.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup15" class="popup-bg">
+											<img src="images/Shuras.ForestOverview.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup16-->
+											<input type="checkbox" id="popup16" hidden>
+										<label for="popup16">
+											<img src="images/Shuras.ForestCloseUp.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup16" class="popup-bg">
+											<img src="images/Shuras.ForestCloseUp.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup17-->
+											<input type="checkbox" id="popup17" hidden>
+										<label for="popup17">
+											<img src="images/Shuras.YakshaArena.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup17" class="popup-bg">
+											<img src="images/Shuras.YakshaArena.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+
+										<!--Popup18-->
+											<input type="checkbox" id="popup18" hidden>
+										<label for="popup18">
+											<img src="images/Shuras.EvilBomOverview.jpg" class="popup-thumb" style="max-width: 125px; height: auto;">
+										</label>
+										<div class="popup-overlay">
+											<label for="popup18" class="popup-bg">
+											<img src="images/Shuras.EvilBomOverview.jpg" class="popup-img" style="width: 1000px; height: auto;">
+											</label>
+										</div>
+										<p>For the level design the assets were created by the fellow graphics team. I later placed these assets in order to create levels that unique from each other. Which would also fit the bosses aswell.</p>
+										</article>
+									</section>
+								</div>
+							</div>
+					</section>
+
+					<!-- Content -->
+							<div class="wrapper">
+								<div class="inner">
+
+									<h3 class="major">Link to scripts</h3>
+									<p>Please check out the scripts that I developed for the game.
+									<article><a href="https://github.com/Batodude/Shura-s-Gauntlet">Click Here</a>
+									</p></article>
+									
+				<!-- Footer -->
+					<section id="footer">
+						<div class="inner">
+							<ul class="copyright">
+								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
